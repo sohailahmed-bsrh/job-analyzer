@@ -1,17 +1,17 @@
 {
   "name": "resume-cover-letter-maker",
   "private": true,
-  "workspaces": ["frontend", "server"],
+  "workspaces": ["frontend", "backend"],
   "scripts": {
-    "dev": "concurrently \"npm run dev -w frontend\" \"npm run dev -w server\"",
+    "dev": "concurrently \"npm run dev -w frontend\" \"npm run dev -w backend\"",
     "dev:frontend": "npm run dev -w frontend",
-    "dev:server": "npm run dev -w server",
+    "dev:backend": "npm run dev -w backend",
     "build": "npm run build -w frontend",
-    "lint": "npm run lint -w frontend && npm run lint -w server",
-    "test": "npm run test -w server",
-    "db:generate": "npm run db:generate -w server",
-    "db:migrate": "npm run db:migrate -w server",
-    "db:studio": "npm run db:studio -w server"
+    "lint": "npm run lint -w frontend && npm run lint -w backend",
+    "test": "npm run test -w backend",
+    "db:generate": "npm run db:generate -w backend",
+    "db:migrate": "npm run db:migrate -w backend",
+    "db:studio": "npm run db:studio -w backend"
   },
   "devDependencies": {
     "concurrently": "^9.2.0"
